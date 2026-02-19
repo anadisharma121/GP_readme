@@ -44,3 +44,36 @@ Return Policy - As all products are made to order we don't refund on return orde
 - From the order is placed to it is deliver. It is good to have a Email Notification for all steps possible
 
 # Customer Support
+# User Login
+- Customers can login to the portal using the credentials provided by Graphic Point. (Customers can't register themselves, only Graphic Point can add them as users)
+- Once customer logged in, they can view the products (signages) customized to their respective Company. (Products will have the logo of the respective Company printed on them)
+- Customers can view the product details such as price, description and material (substrate) options.
+- Customers can place an order by selecting the desired product, choosing the material (substrate) and entering the required details such as quantity, delivery address and PO number.
+- Customers can view their order history and track the status of their current orders.
+
+## User Login Features
+### Product Catalog
+- Customers can browse through the product catalog which is categorized into 13 categories of signages.
+- Each product will have a detailed description, price and material (substrate) options.
+- Customers can select the desired product and choose the material (substrate) to see the final price.
+
+### Order Placement
+- Customers can place an order by selecting the desired product, choosing the material (substrate) and entering the required details such as quantity, delivery address and PO number.
+- Customers can review their order before confirming the purchase.
+
+### Order History and Tracking
+- Customers can view their order history which includes details of past orders such as product name, material (substrate), quantity, price and order status.
+- Customers can track the status of their current orders and receive notifications about order updates and delivery status.
+
+# Platform features
+### Customer facing features
+- The online portal will be built using a web-based platform that is accessible from any device with internet connectivity.
+- Customer can filter products based on categories, material (substrate) and price range to easily find the desired product.
+- The portal will have a secure payment gateway for processing payments and ensuring the safety of customer information.
+
+### Admin facing features
+- A centralized dashboard for Graphic Point to manage products, orders, users and deliveries.
+- Admin can update product details such as price, description and images.
+- Admin can manage user accounts, including adding new users, resetting credentials and approving access.
+- Integration with external applications for delivery management and order tracking.
+- Inventory management to keep track of available materials (substrates) and manage stock levels.
